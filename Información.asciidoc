@@ -34,8 +34,10 @@ Estos recursos estarán en esta entrega.
 La configuración que se puede necesitar es tener la base de datos con el nombre apropiado y las tablas además de los parámetros de cada dato esta configuración se encuentra en un archivo sql o txt dependiendo si uno no funciona. En el video se podrá ver esta situación. 
 La única configuración de los requerimientos es tener el programa NetBeans en forma completa para que se pueda usar los servidores para poder correr el proyecto y como sugerencia es tener el servidor tomcat.
 Ya que para desplegar un archivo war es necesario configurar tomcat que viene en XAMPP ya que pide un usuario y contraseña y por defecto no tienen ninguno tiene que abrir xampp luego en la sección de tomcat en el botón configuración antes de que termine el archivo y arriba de la última línea que tiene este se escribirá lo siguiente
-  <role rolename="manager-gui"/>
-  <user username="tomcat" password="tomcat" roles="manager-gui"/>
+
+    <role rolename="manager-gui"/>
+    <user username="tomcat" password="tomcat" roles="manager-gui"/>
+
 Se puede cambiar el username y password por el que se quiera al final seleccionara el botón archivo y guardar para que cuando entre donde se desplegara el archivo no exista problemas.
 
 # Uso:
@@ -43,55 +45,101 @@ Se puede cambiar el username y password por el que se quiera al final selecciona
 El usuario final y el administrador en este caso es el mismo ya que no está pensado para que clientes o personas ajenas a la ferretería tengan acceso a este programa.
 El menú del programa tendrá tres apartados Inventario, viajes y clientes 
 Para el apartado de inventario
+
 •	Se podrá agregar un nuevo producto 
+
 •	Modificar los productos que ya están 
+
 •	Eliminar algún producto
+
 •	Ir a la sección de pedidos 
+
 •	Regresar a la página anterior
+
 Para agregar un producto se tiene que introducir 
+
 •	Nombre del producto 
+
 •	Cantidad
+
 •	Precio 
+
 •	Descripción 
+
 •	Categoría 
+
 •	Ubicación 
+
 Del mismo modo la opción de modificar es para estos datos, la única información que no se podrá modificar es el número de producto.
 
 Para el apartado de pedidos
+
 •	Se podrá agregar un nuevo pedido 
+
 •	Modificar los pedidos existentes
+
 •	Eliminar algún pedido
+
 •	Regresar a la página anterior
+
 Para agregar un producto se tiene que introducir 
+
 •	Descripción del productos o productos 
+
 •	Fecha en que llegara 
+
 •	Estatus de la entrega 
+
 Del mismo modo la opción de modificar es para estos datos, la única información que no se podrá modificar es el número de pedido.
 
 Para el apartado de viajes
+
 •	Se podrá agregar un nuevo viaje
+
 •	Modificar los viajes existentes
+
 •	Eliminar algún viaje
+
 •	Regresar a la página anterior
+
 Para agregar un viaje se tiene que introducir 
+
 •	Nombre del cliente 
+
 •	Fecha en que llegara 
+
 •	Materiales que le llegaran
+
 •	Descripción 
+
 •	Dinero que debe
+
 •	Estatus de la entrega 
+
 Del mismo modo la opción de modificar es para estos datos, la única información que no se podrá modificar es el número de viaje.
 
 Para el apartado de clientes
+
 •	Se podrá agregar un nuevo cliente
+
 •	Modificar los clientes existentes
+
 •	Eliminar algún cliente
+
 •	Regresar a la página anterior
+
 Para agregar un cliente se tiene que introducir 
+
 •	Nombre del cliente 
+
 •	Deuda que tiene
+
 •	Numero de pago
+
 •	Descripción
+
 •	Fecha de pago 
+
 •	Estatus de la deuda 
+
 Del mismo modo la opción de modificar es para estos datos, la única información que no se podrá modificar es el número de cliente.
