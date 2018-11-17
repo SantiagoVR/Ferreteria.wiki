@@ -6,11 +6,16 @@ Se utilizo el patrón de diseño MVC para tener organizado cada aspecto en difer
 
 # Requerimientos del proyecto:
 Los requerimientos para usar el proyecto son 
-. 1.	JDK de java la versión más reciente si es posible para tu sistema operativo https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
-. 2.	JRE de java versión más reciente si es posible para tu sistema operativo  https://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html
-. 3.	Descargar XAMPP de preferencia la versión más reciente 
+
+1.	JDK de java la versión más reciente si es posible para tu sistema operativo https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
+
+2.	JRE de java versión más reciente si es posible para tu sistema operativo  https://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html
+
+3.	Descargar XAMPP de preferencia la versión más reciente 
+
 . 1.	Tener instalado los apartados de apache, MySQL y Tomcat
-. 4.	Cualquier navegador (Chome, Firefox, Opera, Edge) de preferencia usar Chome o Edge
+
+4.	Cualquier navegador (Chome, Firefox, Opera, Edge) de preferencia usar Chome o Edge
 Si en el caso de que se realice modificaciones al proyecto para mejorar es necesario el siguiente programa ya que se desarrolló en este  
 . 5.	NetBeans 8.2 o superior dependiendo de que versión esté disponible en su forma completa https://netbeans.org/downloads/ al momento de la instalación se puede modificar el servidor para su despliegue por defecto esta Glassfish se puede cambiar o dejarlo pero yo recomiendo que se cambie por Tomcat.
 Aparecerá algo como lo siguiente y solo se tiene que seleccionar customize o personalizado dependiendo del idioma en el que este y cambiar por tomcat en el servidor.
